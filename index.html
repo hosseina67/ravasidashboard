@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>داشبورد ابزارهای کاربردی - نسخه پرسرعت</title>
+    <style>
+      body {
+        margin: 0;
+        background-color: #f8fafc;
+        direction: rtl;
+        text-align: right;
+      }
+      #root { min-height: 100vh; }
+      .loading-fallback {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: sans-serif;
+        color: #64748b;
+      }
+      .loader {
+        border: 4px solid #f3f4f6;
+        border-top: 4px solid #3b82f6;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "xlsx": "https://esm.sh/xlsx@^0.18.5",
+    "jszip": "https://esm.sh/jszip@^3.10.1",
+    "jspdf": "https://esm.sh/jspdf@^4.0.0",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "express": "https://esm.sh/express@^5.2.1",
+    "path": "https://esm.sh/path@^0.12.7",
+    "url": "https://esm.sh/url@^0.11.4",
+    "file-saver": "https://esm.sh/file-saver@^2.0.5",
+    "vazirmatn/": "https://esm.sh/vazirmatn@^33.0.3/",
+    "http-proxy-middleware": "https://esm.sh/http-proxy-middleware@^3.0.5",
+    "lucide-react": "https://esm.sh/lucide-react@0.344.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root">
+      <div class="loading-fallback">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+          <div class="loader"></div>
+          <p>در حال بارگذاری داشبورد هوشمند...</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./index.tsx"></script>
+  </body>
+</html>
